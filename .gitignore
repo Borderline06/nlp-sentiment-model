@@ -1,0 +1,17 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Modelos pesados de Deep Learning (¡CRÍTICO!)
+Final/
+*.safetensors
+*.bin
+*.pt
+
+# Base de datos del Dashboard
+dashboard_data.csv
